@@ -1,5 +1,0 @@
-{
-  "tmdb": { "apiKey": "" },
-  "radarr": { "url": "http://localhost:7878", "apiKey": "" },
-  "plex": { "url": "http://localhost:32400", "token": "" }
-}

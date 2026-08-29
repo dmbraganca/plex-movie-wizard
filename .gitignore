@@ -1,5 +1,7 @@
 node_modules/
-server/config.json
-client/dist/
+dist/
 .env
-*.log
+.env.local
+web/.env
+*.tsbuildinfo
+.DS_Store
